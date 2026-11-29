@@ -1,6 +1,6 @@
 # Hein Sitt Tun — Portfolio
 
-Static site. Open `index.html` or deploy the folder to GitHub Pages / Vercel as-is.
+Static site. Open `index.html` or deploy the folder to GitHub Pages
 
 ```
 portfolio/
