@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#bcaaff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#bcaaff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#4a5bd8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#4a5bd8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#bcaaff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#bcaaff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0b0b14"/>
+  <ellipse cx="1010" cy="40" rx="470" ry="330" fill="url(#glow1)"/>
+  <ellipse cx="120" cy="620" rx="420" ry="300" fill="url(#glow2)"/>
+
+  <!-- badge -->
+  <rect x="88" y="62" width="184" height="34" rx="17" fill="#ffffff" fill-opacity="0.04"
+        stroke="#cdc4ff" stroke-opacity="0.16"/>
+  <circle cx="108" cy="79" r="3.5" fill="#bcaaff"/>
+  <text x="122" y="84" font-family="Inter" font-size="12" font-weight="600" letter-spacing="2.6"
+        fill="#8985a3">DEVOPS ENGINEER</text>
+
+  <!-- logo mark -->
+  <rect x="1056" y="62" width="56" height="56" rx="14" fill="#000000" stroke="#cdc4ff" stroke-opacity="0.18"/>
+  <text x="1084" y="104" font-family="Instrument Serif" font-style="italic" font-size="36"
+        text-anchor="middle" fill="#ffffff">h</text>
+
+  <!-- headline -->
+  <text x="88" y="224" font-family="Inter" font-size="80" font-weight="600" letter-spacing="-1.5" fill="#ffffff">Infrastructure</text>
+  <text x="88" y="312" font-family="Inter" font-size="80" font-weight="600" letter-spacing="-1.5" fill="#ffffff">that stays <tspan font-family="Instrument Serif" font-style="italic" font-weight="400" letter-spacing="-0.5">quietly</tspan></text>
+  <text x="88" y="400" font-family="Instrument Serif" font-style="italic" font-size="80" letter-spacing="-0.5" fill="#ffffff">reliable.</text>
+
+  <rect x="88" y="452" width="1024" height="1.4" fill="url(#rule)"/>
+
+  <text x="88" y="502" font-family="Inter" font-size="23" font-weight="600" fill="#ffffff">Hein Sitt Tun</text>
+  <text x="88" y="502" font-family="Inter" font-size="23" font-weight="400" fill="#c2bfd6" dx="152">— DevOps Engineer | Cloud &amp; Infrastructure</text>
+
+  <text x="88" y="574" font-family="Inter" font-size="14" fill="#8985a3" letter-spacing="0.4">3 featured projects · 7 certifications · 2 roles</text>
+  <text x="1112" y="574" font-family="Inter" font-size="14" fill="#8985a3" text-anchor="end" letter-spacing="0.4">heinsitt.github.io</text>
+</svg>
