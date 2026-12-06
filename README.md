@@ -173,3 +173,9 @@ the role and employer as a knowledge panel rather than a blue link.
 - The hero video has not been compressed yet, and the CloudFront fallback is still referenced.
 - No skip link and no active-section state in the navigation.
 - No structured data yet.
+
+## Licence
+
+This is a personal site. The copy, the photographs, the certificate images and the project
+descriptions are mine and are not for reuse. The code is here to read and learn from; if you
+borrow the structure, write your own content.
