@@ -165,3 +165,11 @@ the role and employer as a knowledge panel rather than a blue link.
 - **Simple Icons** (CC0) for the technology marks, with the Zabbix mark from the selfh.st
   icon set.
 - Plain HTML, CSS and JavaScript. No framework, no build step, no analytics.
+
+## Known limitations
+
+- The three project cards currently point at the GitHub profile; the individual repositories
+  and live case studies are still being finished.
+- The hero video has not been compressed yet, and the CloudFront fallback is still referenced.
+- No skip link and no active-section state in the navigation.
+- No structured data yet.
